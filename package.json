@@ -14,7 +14,7 @@
   "dependencies": {
     "stylelint-config-standard": "^22.0.0",
     "stylelint-order": "^4.1.0",
-    "stylelint-scss": "^3.17.1"
+    "stylelint-scss": "^7.5.0"
   },
   "devDependencies": {
     "stylelint": "^13.13.0"
